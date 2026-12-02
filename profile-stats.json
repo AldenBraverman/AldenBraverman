@@ -3,90 +3,90 @@
   "owned_repos_found": 72,
   "repos_analyzed_non_forks": 66,
   "recent_window_days": 180,
-  "recent_repos_pushed": 8,
+  "recent_repos_pushed": 7,
   "stars_earned_total": 11,
   "top_languages_all_time": [
     {
       "language": "C#",
       "bytes": 4703219,
-      "percentage": 34.8888
+      "percentage": 33.3473
     },
     {
       "language": "JavaScript",
-      "bytes": 3953084,
-      "percentage": 29.3243
+      "bytes": 4238442,
+      "percentage": 30.0519
     },
     {
       "language": "C++",
       "bytes": 1875541,
-      "percentage": 13.9129
+      "percentage": 13.2982
     },
     {
       "language": "Python",
-      "bytes": 981894,
-      "percentage": 7.2838
+      "bytes": 1280812,
+      "percentage": 9.0814
     },
     {
       "language": "C",
       "bytes": 555037,
-      "percentage": 4.1173
+      "percentage": 3.9354
     },
     {
       "language": "CMake",
       "bytes": 423544,
-      "percentage": 3.1419
+      "percentage": 3.0031
     },
     {
       "language": "TypeScript",
       "bytes": 232393,
-      "percentage": 1.7239
+      "percentage": 1.6477
     },
     {
       "language": "Shell",
       "bytes": 180045,
-      "percentage": 1.3356
+      "percentage": 1.2766
     }
   ],
   "top_languages_recent_window": [
     {
-      "language": "C++",
-      "bytes": 744361,
-      "percentage": 38.5653
+      "language": "Python",
+      "bytes": 945313,
+      "percentage": 38.7044
     },
     {
-      "language": "Python",
-      "bytes": 646395,
-      "percentage": 33.4897
+      "language": "C++",
+      "bytes": 644830,
+      "percentage": 26.4016
     },
     {
       "language": "JavaScript",
-      "bytes": 321912,
-      "percentage": 16.6783
+      "bytes": 607270,
+      "percentage": 24.8638
     },
     {
       "language": "TypeScript",
-      "bytes": 94233,
-      "percentage": 4.8822
+      "bytes": 86837,
+      "percentage": 3.5554
+    },
+    {
+      "language": "CSS",
+      "bytes": 56240,
+      "percentage": 2.3027
     },
     {
       "language": "HTML",
-      "bytes": 24123,
-      "percentage": 1.2498
+      "bytes": 27033,
+      "percentage": 1.1068
     },
     {
       "language": "Max",
       "bytes": 23686,
-      "percentage": 1.2272
+      "percentage": 0.9698
     },
     {
       "language": "Shell",
-      "bytes": 21243,
-      "percentage": 1.1006
-    },
-    {
-      "language": "CSS",
-      "bytes": 20846,
-      "percentage": 1.08
+      "bytes": 20761,
+      "percentage": 0.85
     }
   ]
 }
