@@ -9,84 +9,84 @@
     {
       "language": "C#",
       "bytes": 4703219,
-      "percentage": 33.3473
+      "percentage": 33.3023
     },
     {
       "language": "JavaScript",
-      "bytes": 4238442,
-      "percentage": 30.0519
+      "bytes": 4257481,
+      "percentage": 30.1462
     },
     {
       "language": "C++",
       "bytes": 1875541,
-      "percentage": 13.2982
+      "percentage": 13.2802
     },
     {
       "language": "Python",
       "bytes": 1280812,
-      "percentage": 9.0814
+      "percentage": 9.0691
     },
     {
       "language": "C",
       "bytes": 555037,
-      "percentage": 3.9354
+      "percentage": 3.9301
     },
     {
       "language": "CMake",
       "bytes": 423544,
-      "percentage": 3.0031
+      "percentage": 2.999
     },
     {
       "language": "TypeScript",
       "bytes": 232393,
-      "percentage": 1.6477
+      "percentage": 1.6455
     },
     {
       "language": "Shell",
       "bytes": 180045,
-      "percentage": 1.2766
+      "percentage": 1.2749
     }
   ],
   "top_languages_recent_window": [
     {
       "language": "Python",
       "bytes": 945313,
-      "percentage": 38.7044
+      "percentage": 38.4051
     },
     {
       "language": "C++",
       "bytes": 644830,
-      "percentage": 26.4016
+      "percentage": 26.1974
     },
     {
       "language": "JavaScript",
-      "bytes": 607270,
-      "percentage": 24.8638
+      "bytes": 626309,
+      "percentage": 25.4449
     },
     {
       "language": "TypeScript",
       "bytes": 86837,
-      "percentage": 3.5554
+      "percentage": 3.5279
     },
     {
       "language": "CSS",
       "bytes": 56240,
-      "percentage": 2.3027
+      "percentage": 2.2849
     },
     {
       "language": "HTML",
       "bytes": 27033,
-      "percentage": 1.1068
+      "percentage": 1.0983
     },
     {
       "language": "Max",
       "bytes": 23686,
-      "percentage": 0.9698
+      "percentage": 0.9623
     },
     {
       "language": "Shell",
       "bytes": 20761,
-      "percentage": 0.85
+      "percentage": 0.8435
     }
   ]
 }
