@@ -19,50 +19,50 @@
 <text class="value" x="320" y="132">66 / 72</text>
 <text class="meta" x="24" y="166">Recent window: last 180 days (7 repos pushed)</text>
 <text class="label" x="24" y="188">Top languages (last 180 days, by bytes in recently pushed repos)</text>
-<text class="lang" x="24" y="229">Python (38.41%)</text>
+<text class="lang" x="24" y="229">Python (37.70%)</text>
 <rect class="barBg" x="290" y="214" width="560" height="16" />
-<rect class="barFillRecent" x="290" y="214" width="215" height="16" />
-<text class="lang" x="24" y="259">C++ (26.20%)</text>
+<rect class="barFillRecent" x="290" y="214" width="211" height="16" />
+<text class="lang" x="24" y="259">JavaScript (26.56%)</text>
 <rect class="barBg" x="290" y="244" width="560" height="16" />
-<rect class="barFillRecent" x="290" y="244" width="146" height="16" />
-<text class="lang" x="24" y="289">JavaScript (25.44%)</text>
+<rect class="barFillRecent" x="290" y="244" width="148" height="16" />
+<text class="lang" x="24" y="289">C++ (25.71%)</text>
 <rect class="barBg" x="290" y="274" width="560" height="16" />
-<rect class="barFillRecent" x="290" y="274" width="142" height="16" />
-<text class="lang" x="24" y="319">TypeScript (3.53%)</text>
+<rect class="barFillRecent" x="290" y="274" width="144" height="16" />
+<text class="lang" x="24" y="319">TypeScript (3.46%)</text>
 <rect class="barBg" x="290" y="304" width="560" height="16" />
 <rect class="barFillRecent" x="290" y="304" width="19" height="16" />
-<text class="lang" x="24" y="349">CSS (2.28%)</text>
+<text class="lang" x="24" y="349">CSS (2.50%)</text>
 <rect class="barBg" x="290" y="334" width="560" height="16" />
-<rect class="barFillRecent" x="290" y="334" width="12" height="16" />
-<text class="lang" x="24" y="379">HTML (1.10%)</text>
+<rect class="barFillRecent" x="290" y="334" width="14" height="16" />
+<text class="lang" x="24" y="379">HTML (1.08%)</text>
 <rect class="barBg" x="290" y="364" width="560" height="16" />
 <rect class="barFillRecent" x="290" y="364" width="6" height="16" />
-<text class="lang" x="24" y="409">Max (0.96%)</text>
+<text class="lang" x="24" y="409">Max (0.94%)</text>
 <rect class="barBg" x="290" y="394" width="560" height="16" />
 <rect class="barFillRecent" x="290" y="394" width="5" height="16" />
-<text class="lang" x="24" y="439">Shell (0.84%)</text>
+<text class="lang" x="24" y="439">Shell (0.83%)</text>
 <rect class="barBg" x="290" y="424" width="560" height="16" />
 <rect class="barFillRecent" x="290" y="424" width="4" height="16" />
 <text class="label" x="24" y="468">Top languages (all-time, by bytes)</text>
-<text class="lang" x="24" y="509">C# (33.30%)</text>
+<text class="lang" x="24" y="509">C# (33.19%)</text>
 <rect class="barBg" x="290" y="494" width="560" height="16" />
-<rect class="barFillAll" x="290" y="494" width="186" height="16" />
-<text class="lang" x="24" y="539">JavaScript (30.15%)</text>
+<rect class="barFillAll" x="290" y="494" width="185" height="16" />
+<text class="lang" x="24" y="539">JavaScript (30.33%)</text>
 <rect class="barBg" x="290" y="524" width="560" height="16" />
-<rect class="barFillAll" x="290" y="524" width="168" height="16" />
-<text class="lang" x="24" y="569">C++ (13.28%)</text>
+<rect class="barFillAll" x="290" y="524" width="169" height="16" />
+<text class="lang" x="24" y="569">C++ (13.24%)</text>
 <rect class="barBg" x="290" y="554" width="560" height="16" />
 <rect class="barFillAll" x="290" y="554" width="74" height="16" />
-<text class="lang" x="24" y="599">Python (9.07%)</text>
+<text class="lang" x="24" y="599">Python (9.04%)</text>
 <rect class="barBg" x="290" y="584" width="560" height="16" />
 <rect class="barFillAll" x="290" y="584" width="50" height="16" />
-<text class="lang" x="24" y="629">C (3.93%)</text>
+<text class="lang" x="24" y="629">C (3.92%)</text>
 <rect class="barBg" x="290" y="614" width="560" height="16" />
-<rect class="barFillAll" x="290" y="614" width="22" height="16" />
-<text class="lang" x="24" y="659">CMake (3.00%)</text>
+<rect class="barFillAll" x="290" y="614" width="21" height="16" />
+<text class="lang" x="24" y="659">CMake (2.99%)</text>
 <rect class="barBg" x="290" y="644" width="560" height="16" />
 <rect class="barFillAll" x="290" y="644" width="16" height="16" />
-<text class="lang" x="24" y="689">TypeScript (1.65%)</text>
+<text class="lang" x="24" y="689">TypeScript (1.64%)</text>
 <rect class="barBg" x="290" y="674" width="560" height="16" />
 <rect class="barFillAll" x="290" y="674" width="9" height="16" />
 <text class="lang" x="24" y="719">Shell (1.27%)</text>

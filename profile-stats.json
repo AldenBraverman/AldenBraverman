@@ -9,84 +9,84 @@
     {
       "language": "C#",
       "bytes": 4703219,
-      "percentage": 33.3023
+      "percentage": 33.1938
     },
     {
       "language": "JavaScript",
-      "bytes": 4257481,
-      "percentage": 30.1462
+      "bytes": 4297179,
+      "percentage": 30.3281
     },
     {
       "language": "C++",
       "bytes": 1875541,
-      "percentage": 13.2802
+      "percentage": 13.237
     },
     {
       "language": "Python",
       "bytes": 1280812,
-      "percentage": 9.0691
+      "percentage": 9.0396
     },
     {
       "language": "C",
       "bytes": 555037,
-      "percentage": 3.9301
+      "percentage": 3.9173
     },
     {
       "language": "CMake",
       "bytes": 423544,
-      "percentage": 2.999
+      "percentage": 2.9892
     },
     {
       "language": "TypeScript",
       "bytes": 232393,
-      "percentage": 1.6455
+      "percentage": 1.6402
     },
     {
       "language": "Shell",
       "bytes": 180045,
-      "percentage": 1.2749
+      "percentage": 1.2707
     }
   ],
   "top_languages_recent_window": [
     {
       "language": "Python",
       "bytes": 945313,
-      "percentage": 38.4051
+      "percentage": 37.6978
+    },
+    {
+      "language": "JavaScript",
+      "bytes": 666007,
+      "percentage": 26.5595
     },
     {
       "language": "C++",
       "bytes": 644830,
-      "percentage": 26.1974
-    },
-    {
-      "language": "JavaScript",
-      "bytes": 626309,
-      "percentage": 25.4449
+      "percentage": 25.715
     },
     {
       "language": "TypeScript",
       "bytes": 86837,
-      "percentage": 3.5279
+      "percentage": 3.4629
     },
     {
       "language": "CSS",
-      "bytes": 56240,
-      "percentage": 2.2849
+      "bytes": 62721,
+      "percentage": 2.5012
     },
     {
       "language": "HTML",
-      "bytes": 27033,
-      "percentage": 1.0983
+      "bytes": 27031,
+      "percentage": 1.078
     },
     {
       "language": "Max",
       "bytes": 23686,
-      "percentage": 0.9623
+      "percentage": 0.9446
     },
     {
       "language": "Shell",
       "bytes": 20761,
-      "percentage": 0.8435
+      "percentage": 0.8279
     }
   ]
 }
