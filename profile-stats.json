@@ -9,84 +9,84 @@
     {
       "language": "C#",
       "bytes": 4703219,
-      "percentage": 33.1938
+      "percentage": 33.0152
     },
     {
       "language": "JavaScript",
-      "bytes": 4297179,
-      "percentage": 30.3281
+      "bytes": 4370569,
+      "percentage": 30.6801
     },
     {
       "language": "C++",
       "bytes": 1875541,
-      "percentage": 13.237
+      "percentage": 13.1657
     },
     {
       "language": "Python",
       "bytes": 1280812,
-      "percentage": 9.0396
+      "percentage": 8.9909
     },
     {
       "language": "C",
       "bytes": 555037,
-      "percentage": 3.9173
+      "percentage": 3.8962
     },
     {
       "language": "CMake",
       "bytes": 423544,
-      "percentage": 2.9892
+      "percentage": 2.9732
     },
     {
       "language": "TypeScript",
       "bytes": 232393,
-      "percentage": 1.6402
+      "percentage": 1.6313
     },
     {
       "language": "Shell",
       "bytes": 180045,
-      "percentage": 1.2707
+      "percentage": 1.2639
     }
   ],
   "top_languages_recent_window": [
     {
       "language": "Python",
       "bytes": 945313,
-      "percentage": 37.6978
+      "percentage": 36.5796
     },
     {
       "language": "JavaScript",
-      "bytes": 666007,
-      "percentage": 26.5595
+      "bytes": 739397,
+      "percentage": 28.6115
     },
     {
       "language": "C++",
       "bytes": 644830,
-      "percentage": 25.715
+      "percentage": 24.9522
     },
     {
       "language": "TypeScript",
       "bytes": 86837,
-      "percentage": 3.4629
+      "percentage": 3.3602
     },
     {
       "language": "CSS",
-      "bytes": 62721,
-      "percentage": 2.5012
+      "bytes": 65714,
+      "percentage": 2.5429
     },
     {
       "language": "HTML",
-      "bytes": 27031,
-      "percentage": 1.078
+      "bytes": 27306,
+      "percentage": 1.0566
     },
     {
       "language": "Max",
       "bytes": 23686,
-      "percentage": 0.9446
+      "percentage": 0.9165
     },
     {
       "language": "Shell",
       "bytes": 20761,
-      "percentage": 0.8279
+      "percentage": 0.8034
     }
   ]
 }
