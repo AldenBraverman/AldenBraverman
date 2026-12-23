@@ -3,7 +3,7 @@
   "owned_repos_found": 73,
   "repos_analyzed_non_forks": 66,
   "recent_window_days": 180,
-  "recent_repos_pushed": 6,
+  "recent_repos_pushed": 5,
   "stars_earned_total": 11,
   "top_languages_all_time": [
     {
@@ -51,42 +51,42 @@
     {
       "language": "Python",
       "bytes": 945313,
-      "percentage": 37.2699
-    },
-    {
-      "language": "JavaScript",
-      "bytes": 739397,
-      "percentage": 29.1514
+      "percentage": 39.6954
     },
     {
       "language": "C++",
       "bytes": 599878,
-      "percentage": 23.6508
+      "percentage": 25.19
+    },
+    {
+      "language": "JavaScript",
+      "bytes": 592473,
+      "percentage": 24.879
     },
     {
       "language": "TypeScript",
       "bytes": 86837,
-      "percentage": 3.4236
+      "percentage": 3.6464
     },
     {
       "language": "CSS",
-      "bytes": 65714,
-      "percentage": 2.5908
+      "bytes": 63346,
+      "percentage": 2.66
     },
     {
       "language": "HTML",
-      "bytes": 27306,
-      "percentage": 1.0766
+      "bytes": 26744,
+      "percentage": 1.123
     },
     {
       "language": "Max",
       "bytes": 23686,
-      "percentage": 0.9338
+      "percentage": 0.9946
     },
     {
       "language": "Shell",
-      "bytes": 20761,
-      "percentage": 0.8185
+      "bytes": 19719,
+      "percentage": 0.828
     }
   ]
 }
